@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+nltk
+streamlit
+joblib
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
